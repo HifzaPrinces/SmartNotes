@@ -43,4 +43,4 @@ After downloading the APK, install it on your Android device by opening the file
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-link>
+git clone <[your-repo-link](https://github.com/HifzaPrinces/SmartNotes.git)>
